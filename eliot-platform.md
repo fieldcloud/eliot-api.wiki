@@ -27,6 +27,14 @@ eliot cloud platform accepts data from devices connected to:
 
 ![](https://github.com/fieldcloud/eliot-api/blob/master/eliot%20platform.png)
 
+## Typical use case
+
+eliot platform simplify objects deployement when:
+
+* the same object is deployed in different locations and accessible networks are differents
+* for the same site, objects require different capabilities and connectivity
+
+![](https://github.com/fieldcloud/eliot-api/blob/master/eliot%20data%20transfer.png)
 
 ## eliot json objects
 
