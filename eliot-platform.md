@@ -8,7 +8,7 @@ eliot, for ExperimentaL Internet Of Things, is a platform developed by [fieldclo
 
 The objective of eliot platform is to help developers connect heterogeneous devices to various networks and collect data into specific applications. 
 
-Every sensor data are accessible in an eliot json format no matter the network they're connected to.
+Sensor data are accessible in an eliot json format no matter the network they're connected to.
 
 eliot store received data and allow developers access for development usages. For production, the good practice is to use external services where data are transmitted.
 
