@@ -2,15 +2,84 @@
 
 ## eliot
 
-eliot, for ExperimantaL Internet Of Things, is a platform developed by [fieldcloud SAS](fieldcloud.com) to test and validate IoT network connectivity.
+eliot, for ExperimentaL Internet Of Things, is a platform developed by [fieldcloud SAS](fieldcloud.com) to test and validate IoT network connectivity.
 
 ## Purpose
+
+The objective of eliot platform is to help developers connect heterogeneous devices to various networks and collect data into specific applications. 
+
+Every sensor data are accessible in an eliot json format no matter the network they're connected to.
+
+eliot store received data and allow developers access for development usages. For production, the good practice is to use external services where data are transmitted.
 
 # Principles
 
 ## eliot architecture
 
+eliot cloud platform accepts data from devices connected to:
+
+* sigfox
+* Objenious (LoRa)
+* inmarsat (LoRa)
+* gsm/GPRS, 3G, 4G 
+* wifi
+* on demand
+
 ![](https://github.com/fieldcloud/eliot-api/blob/master/eliot%20platform.png)
+
+
+## eliot json objects
+
+Data are stored and transmitted respecting json format:
+
+```json
+{
+    "client": "", 
+    "eliot_time": "2018-06-05 16:14:35.367015",
+    "id": "",
+    "response_data": {
+        "code": null,
+        "payload": "",
+        "trainer_kit": ""
+    },
+    "response_meta": {
+        "com_type": "",
+        "data_type": "uplink",
+        "error": null,
+        "id_module": "",
+        "latitude": "",
+        "longitude": "",
+        "rssi": "",
+        "station": "",
+        "time": "2018-06-05 16:14:34"
+    },
+    "time": "2018-06-05 16:14:35.363014"
+}
+```
+
+json object description:
+
+* client: client id
+* eliot_time: when data are stored
+* id: device serial number
+* time: when eliot receive the message
+* response_data: data from sensor
+
+    * payload: data hexadecimal representation
+    * trainer_kit: device group id
+
+* response_meta: additionnal information from network operator
+
+    * com_type: network operator and 
+    * data_type: type of message (uplink)
+    * error: error message and type
+    * id_module: operator UID
+    * latitude: estimated device latitude from operator
+    * longitude: estimated device longitude from operator
+    * rssi: signal quality
+    * station: operator basestation id
+    * time: operator time
+
 
 # API
 
