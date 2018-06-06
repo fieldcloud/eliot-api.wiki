@@ -91,12 +91,12 @@ To allow sensor send data throw heterogeneous networks, fieldcloud has developed
 
 To allow developpers access data received by eliot platform, fieldcloud has developed a RESTful API. For more informations about this API, please visit [online specification](https://doc.eliot.in/api/#).
 
-# Provisionning
+# Provisioning
 
 ## Client creation
 
-Ask your fieldcloud interlocutor for client creation and api key provisionning.
+Ask your fieldcloud contact for client creation and api key provisioning.
 
-## Sensor provisionning
+## Sensor provisioning
 
-For sensor provisionning, fill the [exchange sheet.](https://github.com/fieldcloud/eliot-api/raw/master/Device%20serial%20numbers.xlsx)
+For sensor provisioning, fill the [exchange sheet.](https://github.com/fieldcloud/eliot-api/raw/master/Device%20serial%20numbers.xlsx)
