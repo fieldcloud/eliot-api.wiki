@@ -24,3 +24,10 @@ To allow developpers access data received by eliot platform, fieldcloud has deve
 
 # Provisionning
 
+## Client creation
+
+Ask your fieldcloud interlocutor for client creation and api key provisionning.
+
+## Sensor provisionning
+
+For sensor provisionning, fill the [exchange sheet.](https://github.com/fieldcloud/eliot-api/blob/master/Device%20serial%20numbers.xlsx)
