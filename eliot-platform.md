@@ -2,7 +2,7 @@
 
 ## eliot
 
-eliot (ExperimentaL Internet Of Things), is a converged data platform developed by [fieldcloud SAS](fieldcloud.com) to simplify Internet of Things connectivity between devices on multiple networks and application platform by handling data payload parsing, formatting and 3rd party cloud API integrations.
+eliot (ExperimentaL Internet Of Things), is a converged data platform developed by [fieldcloud SAS](fieldcloud.com) to simplify Internet of Things connectivity between devices on multiple networks and application platforms by handling data payload parsing, formatting and 3rd party cloud API integrations.
 
 ## Purpose
 
