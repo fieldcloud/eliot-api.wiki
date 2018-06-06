@@ -87,7 +87,7 @@ json object description:
 
 To allow sensor send data throw heterogeneous networks, fieldcloud has developed and configure specific connectors. Those connectors are setup by fieldcloud's team for each network operator.
 
-## Access side
+## Data access side
 
 To allow developpers access data received by eliot platform, fieldcloud has developed a RESTful API. For more informations about this API, please visit [online specification](https://doc.eliot.in/api/#).
 
